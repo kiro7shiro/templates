@@ -1,0 +1,12 @@
+<div>
+    <div>control test</div>
+    <div><%= text %></div>
+    <div><%- await include('insert.ejs', locals) %></div>
+    <div>
+        counter: <%= count %>
+        <div>
+            <input type="button" value="inc" data-event="click" data-action="inc">
+            <input type="button" value="dec" data-event="click" data-action="dec">
+        </div>
+    </div>
+</div>

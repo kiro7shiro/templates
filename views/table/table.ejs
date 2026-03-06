@@ -1,0 +1,13 @@
+<table>
+    <thead>
+        <tr>
+            <th>header 1</th>
+        </tr>
+    </thead>
+    <tbody>
+        <% for( let rCnt = 0; rCnt < rows.length; rCnt++ ) { %>
+            <% const rowData = Object.assign({}, rows[rCnt], {rowId: rCnt}) %>
+            <%- await include('table/row.ejs', rowData) %>
+        <% } %>
+    </tbody>
+</table>

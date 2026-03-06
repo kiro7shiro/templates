@@ -5,9 +5,9 @@ describe('templates', function () {
     const templates = require('../index.js')
 
     const app = express()
-    const sub = templates({ views: './views' })
-    app.use(sub)
-
+    const engine = templates({ views: './views' })
+    app.use(engine)
+    
     const server = app.listen(5500, function () {
         console.log('server started on port 5500')
     })
